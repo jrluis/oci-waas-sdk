@@ -1,0 +1,27 @@
+{
+    "name": "jrluis/oci-waas-sdk",
+    "description": "PHP library for managing OCI WAAS access rules - adding IP addresses to WAAS policies",
+    "type": "library",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "João Luís",
+            "email": "jrluis@gmail.com"
+        }
+    ],
+    "require": {
+        "php": "^8.1",
+        "hitrov/oci-api-php-request-sign": "^1.2",
+        "guzzlehttp/guzzle": "^7.0"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^9.0|^10.0",
+        "orchestra/testbench": "^7.0|^8.0|^9.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Jrluis\\OCI\\WAAS\\": "src/"
+        }
+    }
+}
+
